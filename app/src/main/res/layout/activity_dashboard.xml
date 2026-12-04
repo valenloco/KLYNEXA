@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0F0F1A"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="KLYNEXA"
+            android:textColor="#A855F7"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.10" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Panel principal"
+            android:textColor="#FFFFFF"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:layout_marginTop="32dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bienvenido al sistema de gestión"
+            android:textColor="#B8B8C7"
+            android:textSize="14sp"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="26dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="GESTIÓN DEL CENTRO"
+            android:textColor="#A855F7"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="14dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="75dp"
+            android:gravity="center_vertical"
+            android:padding="18dp"
+            android:text="Clientes"
+            android:textColor="#FFFFFF"
+            android:textSize="17sp"
+            android:background="#18182F"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="75dp"
+            android:gravity="center_vertical"
+            android:padding="18dp"
+            android:text="Especialistas"
+            android:textColor="#FFFFFF"
+            android:textSize="17sp"
+            android:background="#18182F"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="75dp"
+            android:gravity="center_vertical"
+            android:padding="18dp"
+            android:text="Servicios"
+            android:textColor="#FFFFFF"
+            android:textSize="17sp"
+            android:background="#18182F"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="75dp"
+            android:gravity="center_vertical"
+            android:padding="18dp"
+            android:text="Citas"
+            android:textColor="#FFFFFF"
+            android:textSize="17sp"
+            android:background="#18182F"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="75dp"
+            android:gravity="center_vertical"
+            android:padding="18dp"
+            android:text="Disponibilidad"
+            android:textColor="#FFFFFF"
+            android:textSize="17sp"
+            android:background="#18182F"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="75dp"
+            android:gravity="center_vertical"
+            android:padding="18dp"
+            android:text="Pagos"
+            android:textColor="#FFFFFF"
+            android:textSize="17sp"
+            android:background="#18182F"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="75dp"
+            android:gravity="center_vertical"
+            android:padding="18dp"
+            android:text="Reportes"
+            android:textColor="#FFFFFF"
+            android:textSize="17sp"
+            android:background="#18182F"
+            android:layout_marginBottom="20dp" />
+
+    </LinearLayout>
+</ScrollView>
